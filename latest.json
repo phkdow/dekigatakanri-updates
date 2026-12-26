@@ -1,11 +1,11 @@
 {
  "app": "DekigataKanri",
- "version": "0.2.1",
+ "version": "0.2.2",
  "runtimeVersion": "45.2.0",
- "file": "DekigataKanri-0.2.1.dekigata-update",
- "url": "https://raw.githubusercontent.com/phkdow/dekigatakanri-updates/main/updates/DekigataKanri-0.2.1.dekigata-update",
+ "file": "DekigataKanri-0.2.2.dekigata-update",
+ "url": "https://raw.githubusercontent.com/phkdow/dekigatakanri-updates/main/updates/DekigataKanri-0.2.2.dekigata-update",
  "page": "https://github.com/phkdow/dekigatakanri-updates/tree/main/setup",
- "size": 95632,
- "sha256": "c3fd72fb93de9e0d62b4b952f0145db0b90b725ca445876d9e88190bd032ac96",
- "notes": "・オンラインアップデートの動作確認のための版です（中身は 0.2.0 と同じです）"
+ "size": 98197,
+ "sha256": "f9a62fc7c8347c26ed400859f4cc784dc92c4a9d9d204e4c3f30ba87b2628748",
+ "notes": "・ツールバーに「更新履歴」ボタンを付けました（これまでの版の変更点を見られます）"
 }
